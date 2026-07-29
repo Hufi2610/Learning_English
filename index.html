@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Dictionary</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="app-layout">
+
+        <!-- Sidebar -->
+        <aside class="sidebar">
+
+            <div class="logo">
+                📚 Vocabulary
+            </div>
+
+            <nav>
+
+                <a class="active">
+                    📖 Từ vựng của tôi
+                </a>
+
+                <a>
+                    ➕ Thêm từ mới
+                </a>
+
+                <a>
+                    📝 Ôn tập
+                </a>
+
+                <a>
+                    📋 Danh sách
+                </a>
+
+                <a>
+                    📊 Thống kê
+                </a>
+
+                <a>
+                    ⚙️ Cài đặt
+                </a>
+
+            </nav>
+
+        </aside>
+
+        <!-- Content -->
+        <div class="content">
+
+            <header>
+
+                <h1>Từ vựng của tôi</h1>
+
+                <div class="toolbar">
+
+                    <input id="search" type="text" placeholder="Tìm kiếm từ vựng..." />
+
+                    <button id="addBtn">
+                        + Thêm từ mới
+                    </button>
+
+                </div>
+
+            </header>
+
+            <!-- Stats -->
+
+            <section class="stats">
+
+                <div class="stat-card">
+
+                    <div class="icon-box blue">
+                        📚
+                    </div>
+
+                    <div>
+                        <p>Tổng số từ</p>
+                        <h2 id="totalWords">0</h2>
+                    </div>
+
+                </div>
+
+                <div class="stat-card">
+
+                    <div class="icon-box green">
+                        ✅
+                    </div>
+
+                    <div>
+                        <p>Đã ôn tập</p>
+                        <h2>0</h2>
+                    </div>
+
+                </div>
+
+                <div class="stat-card">
+
+                    <div class="icon-box yellow">
+                        ⏰
+                    </div>
+
+                    <div>
+                        <p>Cần ôn tập</p>
+                        <h2>0</h2>
+                    </div>
+
+                </div>
+
+                <div class="stat-card">
+
+                    <div class="icon-box purple">
+                        ⭐
+                    </div>
+
+                    <div>
+                        <p>Yêu thích</p>
+                        <h2>0</h2>
+                    </div>
+
+                </div>
+
+            </section>
+
+            <main id="wordList"></main>
+
+            <div id="loader"></div>
+
+        </div>
+
+    </div>
+
+    <!-- Modal -->
+
+    <div id="modal" class="modal">
+
+        <div class="modal-content">
+
+            <h3 id="modalTitle">
+                Add New Word
+            </h3>
+
+            <input id="txtWord" placeholder="Word / Sentence">
+            <input id="txtIPA" placeholder="IPA">
+            <input id="txtMeaning" placeholder="Meaning">
+            <input id="txtSynonym" placeholder="Synonym">
+
+            <div class="button-group">
+
+                <button id="deleteBtn">
+                    Delete
+                </button>
+
+                <button id="cancelBtn">
+                    Cancel
+                </button>
+
+                <button id="saveBtn">
+                    Save
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <script src="app.js"></script>
+
+</body>
+
+</html>
